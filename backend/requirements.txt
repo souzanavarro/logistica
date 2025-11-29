@@ -1,0 +1,14 @@
+fastapi==0.115.2
+uvicorn[standard]==0.32.0
+sqlalchemy==2.0.34
+psycopg2-binary==2.9.10
+pydantic==2.9.2
+python-dotenv==1.0.1
+paho-mqtt==2.1.0
+redis==5.0.1
+requests==2.32.3
+prometheus-client==0.21.0
+boto3==1.34.0
+or-tools==9.10.4067
+geojson==3.0.1
+jose==3.3.0

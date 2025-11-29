@@ -1,0 +1,15 @@
+{
+  "title":"Fleet — KPIs Logísticos",
+  "panels":[
+    {"type":"graph","title":"Consumo (km/l) por veículo (15m)",
+     "targets":[{"expr":"(sum(rate(distance_km_total[15m])) by (vehicle_id)) / (sum(rate(fuel_liters_total[15m])) by (vehicle_id))","legendFormat":"V{{vehicle_id}}"}],
+     "gridPos":{"h":8,"w":12,"x":0,"y":0}},
+    {"type":"graph","title":"Custo/km por veículo (15m)",
+     "targets":[{"expr":"(sum(rate(fuel_cost_total[15m])) by (vehicle_id)) / (sum(rate(distance_km_total[15m])) by (vehicle_id))","legendFormat":"V{{vehicle_id}}"}],
+     "gridPos":{"h":8,"w":12,"x":12,"y":0}},
+    {"type":"graph","title":"Alertas por hora (speed/idle/enter/exit)",
+     "targets":[{"expr":"sum(rate(alerts_created_total[1h])) by (type)","legendFormat":"{{type}}"}],
+     "gridPos":{"h":8,"w":24,"x":0,"y":8}}
+  ],
+  "schemaVersion":38
+}
